@@ -81,7 +81,7 @@ https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.jso
 
 # EPUB resource URLs
 
-`wasteland-content.xhtml` (filepath relative to OPF package, as expressed in `webpub` manifest links):
+`wasteland-content.xhtml` (filepath relative to OPF package, as expressed in "webpub" manifest links):
 https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/wasteland-content.xhtml
 
 Alternatively, filepath absolute to the zip archive / EPUB container:
