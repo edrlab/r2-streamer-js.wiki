@@ -17,17 +17,20 @@ From: https://idpf.github.io/epub3-samples/samples.html (also see: https://githu
 
 (note that the JSON is canonical, keys are recursively alphabetically sorted)
 
-"webpub" manifest: `application/webpub+json`
+`application/webpub+json` "webpub" manifest:
 https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json
 
-Media Overlays ("MO"): `application/vnd.readium.mo+json`
-(fictitious URLs, as the Wasteland test EPUB does not contains MO)
+`application/vnd.readium.mo+json` Media Overlays ("MO"):
 
 Full MO: https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/media-overlay
 
 Single-chapter MO: https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/media-overlay?resource=chapter.xhtml
 
+Note that these URLs are fictitious, as the current test EPUB (Wasteland) does not contains MO.
+
 # Pretty JSON data (debug)
+
+Note that each page displays the partial JSON output (manifest fragment), immediately followed by a dump of the data model used internally by the "streamer" app.
 
 ## Whole
 
@@ -65,7 +68,6 @@ https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.jso
 
 Media Overlays, `/mediaoverlays` URL suffix:
 https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json/show/mediaoverlays
-
 
 
 
