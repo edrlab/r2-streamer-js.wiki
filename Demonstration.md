@@ -79,5 +79,18 @@ https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.jso
 Media Overlays, `/mediaoverlays` URL suffix:
 https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json/show/mediaoverlays
 
+# EPUB resource URLs
 
+`wasteland-content.xhtml` (filepath relative to OPF package):
+https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/wasteland-content.xhtml
 
+Alternatively, filepath absolute to the zip archive / EPUB container:
+https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/EPUB/wasteland-content.xhtml
+
+...which means that other zip entries can be accessed too:
+
+`META-INF/container.xml`:
+https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/META-INF/container.xml
+
+`EPUB/wasteland.opf`:
+https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/EPUB/wasteland.opf
