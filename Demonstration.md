@@ -22,45 +22,50 @@ https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.jso
 
 Media Overlays ("MO"): `application/vnd.readium.mo+json`
 (fictitious URLs, as the Wasteland test EPUB does not contains MO)
+
 Full MO: https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/media-overlay
+
 Single-chapter MO: https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/media-overlay?resource=chapter.xhtml
 
 # Pretty JSON data (debug)
 
 ## Whole
 
+`/show` URL suffix:
 https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json/show
-or alternatively:
+
+...or alternatively, `/show/all` URL suffix:
 https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json/show/all
 
 ## Filtered
 
-Cover:
+Cover, `/cover` URL suffix:
 https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json/show/cover
 
-Table of Contents:
+Table of Contents, `/toc` URL suffix:
 https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json/show/toc
 
-Metadata:
+Metadata, `/metadata` URL suffix:
 https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json/show/metadata
 
-Spine:
+Spine, `/spine` URL suffix:
 https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json/show/spine
 
-Page List:
+Page List, `/pagelist` URL suffix:
 https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json/show/pagelist
 
-Landmarks:
+Landmarks, `/landmarks` URL suffix:
 https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json/show/landmarks
 
-Links:
+Links, `/links` URL suffix:
 https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json/show/links
 
-Resources:
+Resources, `/resources` URL suffix:
 https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json/show/resources
 
-Media Overlays:
+Media Overlays, `/mediaoverlays` URL suffix:
 https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json/show/mediaoverlays
+
 
 
 
