@@ -2,11 +2,11 @@
 
 EPUB.js:
 
-https://s3.amazonaws.com/epubjs-manifest/examples/manifest.html?href=https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json
+https://s3.amazonaws.com/epubjs-manifest/examples/manifest.html?href=https://readium2-zvltmimmjy.now.sh/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json
 
 Hadrien's viewer:
 
-https://hadriengardeur.github.io/webpub-manifest/examples/viewer/?manifest=true&href=https://readium2.herokuapp.com/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json
+https://hadriengardeur.github.io/webpub-manifest/examples/viewer/?manifest=true&href=https://readium2-zvltmimmjy.now.sh/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json
 
 # NodeJS "streamer" app
 
