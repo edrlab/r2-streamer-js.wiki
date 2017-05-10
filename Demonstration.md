@@ -6,11 +6,13 @@ https://s3.amazonaws.com/epubjs-manifest/examples/manifest.html?href=https://rea
 
 Hadrien's viewer:
 
+https://readium2-jqstgjemqk.now.sh/reader-HADRIEN/?manifest=true&href=https%3A%2F%2Freadium2-jqstgjemqk.now.sh%2Fpub%2Fd2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg%3D%3D%2Fmanifest.json
+
 https://hadriengardeur.github.io/webpub-manifest/examples/viewer/?manifest=true&href=https%3A%2F%2Freadium2-jqstgjemqk.now.sh%2Fpub%2Fd2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg%3D%3D%2Fmanifest.json
 
 NYPL viewer:
 
-https://readium2-jqstgjemqk.now.sh/reader/?url=https%3A%2F%2Freadium2-jqstgjemqk.now.sh%2Fpub%2Fd2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg%3D%3D%2Fmanifest.json
+https://readium2-jqstgjemqk.now.sh/reader-NYPL/?url=https%3A%2F%2Freadium2-jqstgjemqk.now.sh%2Fpub%2Fd2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg%3D%3D%2Fmanifest.json
 
 # NodeJS "streamer" app
 
