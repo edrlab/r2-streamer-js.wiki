@@ -1,4 +1,8 @@
-# Reader / navigator links
+# NodeJS "streamer" service
+
+https://readium2-kpobheasmv.now.sh
+
+# Reader / navigator / viewer links
 
 EPUB.js:
 
@@ -13,14 +17,6 @@ https://hadriengardeur.github.io/webpub-manifest/examples/viewer/?manifest=true&
 NYPL viewer:
 
 https://readium2-kpobheasmv.now.sh/readerNYPL/?url=https%3A%2F%2Freadium2-kpobheasmv.now.sh%2Fpub%2Fd2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg%3D%3D%2Fmanifest.json
-
-# NodeJS "streamer" app
-
-Main deployment URL (Now):
-https://readium2-kpobheasmv.now.sh
-
-Secondary deployment URL (Heroku):
-https://readium2.herokuapp.com
 
 # Test EPUB
 
