@@ -4,7 +4,7 @@ https://readium2-whjmcgqssh.now.sh
 
 (with various reader/viewer/navigator links)
 
-# Test EPUB
+# Test EPUBs
 
 `wasteland-otf-obf.epub`
 (contains obfuscated fonts)
