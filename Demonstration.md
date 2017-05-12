@@ -2,26 +2,14 @@
 
 https://readium2-kpobheasmv.now.sh
 
-# Reader / navigator / viewer links
-
-EPUB.js:
-
-https://s3.amazonaws.com/epubjs-manifest/examples/manifest.html?href=https://readium2-kpobheasmv.now.sh/pub/d2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg==/manifest.json
-
-Hadrien's viewer:
-
-https://readium2-kpobheasmv.now.sh/readerHADRIEN/?manifest=true&href=https%3A%2F%2Freadium2-kpobheasmv.now.sh%2Fpub%2Fd2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg%3D%3D%2Fmanifest.json
-
-https://hadriengardeur.github.io/webpub-manifest/examples/viewer/?manifest=true&href=https%3A%2F%2Freadium2-kpobheasmv.now.sh%2Fpub%2Fd2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg%3D%3D%2Fmanifest.json
-
-NYPL viewer:
-
-https://readium2-kpobheasmv.now.sh/readerNYPL/?url=https%3A%2F%2Freadium2-kpobheasmv.now.sh%2Fpub%2Fd2FzdGVsYW5kLW90Zi1vYmYuZXB1Yg%3D%3D%2Fmanifest.json
+(with various reader/viewer/navigator links)
 
 # Test EPUB
 
 `wasteland-otf-obf.epub`
 (contains obfuscated fonts)
+
+`childrens-literature.epub`
 
 From: https://idpf.github.io/epub3-samples/samples.html (also see: https://github.com/IDPF/epub3-samples )
 
