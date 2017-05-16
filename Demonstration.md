@@ -193,6 +193,11 @@ http://eforge.eu/OPDS/_catalog/index.xml
 =>  
 https://readium2-dkquffwxbd.now.sh/opds/http%3A%2F%2Feforge.eu%2FOPDS%2F_catalog%2Findex.xml
 
+EBOOK BIKE:  
+https://ebook.bike/catalog  
+=>  
+https://readium2-dkquffwxbd.now.sh/opds/https%3A%2F%2Febook.bike%2Fcatalog
+
 WOLNELEKTURY:  
 http://www.wolnelektury.pl/opds  
 =>  
@@ -227,3 +232,13 @@ FLASCHENPOST:
 https://flaschenpost.piratenpartei.de/catalog/  
 =>  
 https://readium2-dkquffwxbd.now.sh/opds/https%3A%2F%2Fflaschenpost.piratenpartei.de%2Fcatalog%2F
+
+ANARCHIST LIB:  
+https://theanarchistlibrary.org/opds  
+=>  
+https://readium2-dkquffwxbd.now.sh/opds/https%3A%2F%2Ftheanarchistlibrary.org%2Fopds
+
+BNF.FR (GALLICA):  
+http://gallica.bnf.fr/opds  
+=>  
+https://readium2-dkquffwxbd.now.sh/opds/http%3A%2F%2Fgallica.bnf.fr%2Fopds
