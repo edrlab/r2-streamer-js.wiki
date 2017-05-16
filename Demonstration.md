@@ -19,10 +19,16 @@ Any HTTP URL pointing to a packed EPUB:
 
 https://readium2-fdcxztcoqz.now.sh/url/
 
-Try with `https://readium.firebaseapp.com/epub_content/internal_link.epub`( https://readium2-fdcxztcoqz.now.sh/pub/aHR0cHM6Ly9yZWFkaXVtLmZpcmViYXNlYXBwLmNvbS9lcHViX2NvbnRlbnQvaW50ZXJuYWxfbGluay5lcHVi/ ) for a simple test file,
-or `https://rawgit.com/readium/readium-test-files/master/functional/smoke-tests/SmokeTestFXL/SmokeTestFXL.epub` ( https://readium2-fdcxztcoqz.now.sh/pub/aHR0cHM6Ly9yYXdnaXQuY29tL3JlYWRpdW0vcmVhZGl1bS10ZXN0LWZpbGVzL21hc3Rlci9mdW5jdGlvbmFsL3Ntb2tlLXRlc3RzL1Ntb2tlVGVzdEZYTC9TbW9rZVRlc3RGWEwuZXB1Yg==/ ) for a large sample (>5MB).
+Try with:  
+`https://readium.firebaseapp.com/epub_content/internal_link.epub`  
+( https://readium2-fdcxztcoqz.now.sh/pub/aHR0cHM6Ly9yZWFkaXVtLmZpcmViYXNlYXBwLmNvbS9lcHViX2NvbnRlbnQvaW50ZXJuYWxfbGluay5lcHVi/ )  
+for a simple test file,  
+...or:  
+`https://rawgit.com/readium/readium-test-files/master/functional/smoke-tests/SmokeTestFXL/SmokeTestFXL.epub`  
+( https://readium2-fdcxztcoqz.now.sh/pub/aHR0cHM6Ly9yYXdnaXQuY29tL3JlYWRpdW0vcmVhZGl1bS10ZXN0LWZpbGVzL21hc3Rlci9mdW5jdGlvbmFsL3Ntb2tlLXRlc3RzL1Ntb2tlVGVzdEZYTC9TbW9rZVRlc3RGWEwuZXB1Yg==/ )  
+for a large sample (>5MB).
 
-Note that HTTP partial requests (byte ranges) are used to query the EPUB's zip archive "on demand".
+Note that HTTP partial requests (byte ranges) are used to query fragments of the EPUB's zip archive "on demand".
 If the server does not support "accept-ranges: bytes", then the download fallback is used (for small EPUB files only).
 
 # Raw JSON data
@@ -181,6 +187,11 @@ MANY BOOKS:
 http://manybooks.net/opds/  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fmanybooks.net%2Fopds%2F
+
+eFORGE:  
+http://eforge.eu/OPDS/_catalog/index.xml  
+=>  
+https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Feforge.eu%2FOPDS%2F_catalog%2Findex.xml
 
 WOLNELEKTURY:  
 http://www.wolnelektury.pl/opds  
