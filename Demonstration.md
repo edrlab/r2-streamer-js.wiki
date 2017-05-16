@@ -160,8 +160,8 @@ http://www.booksonboard.com/xml/catalog.atom
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fwww.booksonboard.com%2Fxml%2Fcatalog.atom
 
 HISTORY STATE GOV:
-https://history.state.gov/api/v1/catalog
-=>
+https://history.state.gov/api/v1/catalog  
+=>  
 https://readium2-fdcxztcoqz.now.sh/opds/https%3A%2F%2Fhistory.state.gov%2Fapi%2Fv1%2Fcatalog
 
 TUEBL.CA:
@@ -184,14 +184,24 @@ http://manybooks.net/opds/
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fmanybooks.net%2Fopds%2F
 
+WOLNELEKTURY
+http://www.wolnelektury.pl/opds  
+=>  
+https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fwww.wolnelektury.pl%2Fopds
+
+MEK.OSZK.HU
+http://bookserver.mek.oszk.hu  
+=>  
+https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fbookserver.mek.oszk.hu
+
 LITRES RU:
-http://opds.litres.ru/
-=>
+http://opds.litres.ru/  
+=>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fopds.litres.ru%2F
 
 CHITANKA:
-http://chitanka.info/catalog.opds
-=>
+http://chitanka.info/catalog.opds  
+=>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fchitanka.info%2Fcatalog.opds
 
 GITBOOK:
