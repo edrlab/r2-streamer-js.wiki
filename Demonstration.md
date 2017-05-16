@@ -107,114 +107,112 @@ Any HTTP URL pointing to a packed EPUB:
 
 https://readium2-fdcxztcoqz.now.sh/opds/
 
-NYPL:
+NYPL:  
 https://instantclassics-beta.librarysimplified.org/index.xml  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/https%3A%2F%2Finstantclassics-beta.librarysimplified.org%2Findex.xml
 
-FEEDBOOKS:
+FEEDBOOKS:  
 https://www.feedbooks.com/catalog.atom  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/https%3A%2F%2Fwww.feedbooks.com%2Fcatalog.atom
 
-http://m.gutenberg.org/ebooks/?format=opds
-
-WEB ARCHIVE:
+WEB ARCHIVE:  
 http://bookserver.archive.org/catalog/  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fbookserver.archive.org%2Fcatalog%2F
 
-SMASHWORDS
+SMASHWORDS:  
 http://www.smashwords.com/lexcycle/  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fwww.smashwords.com%2Flexcycle%2F
 
-ATRAMENTA:
+ATRAMENTA:  
 http://www.atramenta.net/opds/catalog.atom  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fwww.atramenta.net%2Fopds%2Fcatalog.atom
 
-PRAGPUB:
+PRAGPUB:  
 https://pragprog.com/magazines.opds  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/https%3A%2F%2Fpragprog.com%2Fmagazines.opds
 
-STANDARD EBOOK:
+STANDARD EBOOK:  
 https://standardebooks.org/opds/all  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/https%3A%2F%2Fstandardebooks.org%2Fopds%2Fall
 
-OPEN EDITION:
+OPEN EDITION:  
 http://opds.openedition.org  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fopds.openedition.org
 
-REVUES (OPEN EDITION)
+REVUES (OPEN EDITION):  
 http://bookserver.revues.org  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fbookserver.revues.org
 
-BOOKS ON BOARD:
+BOOKS ON BOARD:  
 http://www.booksonboard.com/xml/catalog.atom  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fwww.booksonboard.com%2Fxml%2Fcatalog.atom
 
-HISTORY STATE GOV:
+HISTORY STATE GOV:  
 https://history.state.gov/api/v1/catalog  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/https%3A%2F%2Fhistory.state.gov%2Fapi%2Fv1%2Fcatalog
 
-TUEBL.CA:
+TUEBL.CA:  
 http://tuebl.ca/catalog/  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Ftuebl.ca%2Fcatalog%2F
 
-FBREADER ARMENIAN:
+FBREADER ARMENIAN:  
 http://armebooks.fbreader.org/books/index.xml  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Farmebooks.fbreader.org%2Fbooks%2Findex.xml
 
-EBOOKS GRATUITS:
+EBOOKS GRATUITS:  
 http://www.ebooksgratuits.com/opds/feed.php  
 ==>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fwww.ebooksgratuits.com%2Fopds%2Ffeed.php
 
-MANY BOOKS
+MANY BOOKS:  
 http://manybooks.net/opds/  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fmanybooks.net%2Fopds%2F
 
-WOLNELEKTURY
+WOLNELEKTURY:  
 http://www.wolnelektury.pl/opds  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fwww.wolnelektury.pl%2Fopds
 
-MEK.OSZK.HU
+MEK.OSZK.HU:  
 http://bookserver.mek.oszk.hu  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fbookserver.mek.oszk.hu
 
-LITRES RU:
+LITRES RU:  
 http://opds.litres.ru/  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fopds.litres.ru%2F
 
-CHITANKA:
+CHITANKA:  
 http://chitanka.info/catalog.opds  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Fchitanka.info%2Fcatalog.opds
 
-GITBOOK:
+GITBOOK:  
 https://www.gitbook.com/api/opds/catalog.atom  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/https%3A%2F%2Fwww.gitbook.com%2Fapi%2Fopds%2Fcatalog.atom%20
 
-LIB RUS EC:
+LIB RUS EC:  
 http://lib.rus.ec/opds  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/http%3A%2F%2Flib.rus.ec%2Fopds
 
-flaschenpost:
+FLASCHENPOST:  
 https://flaschenpost.piratenpartei.de/catalog/  
 =>  
 https://readium2-fdcxztcoqz.now.sh/opds/https%3A%2F%2Fflaschenpost.piratenpartei.de%2Fcatalog%2F
