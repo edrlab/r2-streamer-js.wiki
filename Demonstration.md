@@ -113,10 +113,15 @@ Any HTTP URL pointing to a packed EPUB:
 
 https://readium2-dkquffwxbd.now.sh/opds/
 
-NYPL:  
+NYPL INSTANT CLASSICS:  
 https://instantclassics-beta.librarysimplified.org/index.xml  
 =>  
 https://readium2-dkquffwxbd.now.sh/opds/https%3A%2F%2Finstantclassics-beta.librarysimplified.org%2Findex.xml
+
+NYPL OPEN ACCESS:  
+http://oacontent.librarysimplified.org/  
+=>  
+https://readium2-dkquffwxbd.now.sh/opds/http%3A%2F%2Foacontent.librarysimplified.org
 
 FEEDBOOKS:  
 https://www.feedbooks.com/catalog.atom  
