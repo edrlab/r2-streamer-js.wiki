@@ -13,7 +13,7 @@ https://readium2-jjctablmsq.now.sh
 
 From: https://idpf.github.io/epub3-samples/samples.html (also see: https://github.com/IDPF/epub3-samples )
 
-# Custom EPUBs
+# Custom EPUBs (remote URLs)
 
 Any HTTP URL pointing to a packed EPUB:
 
@@ -30,6 +30,19 @@ for a large sample (>5MB).
 
 Note that HTTP partial requests (byte ranges) are used to query fragments of the EPUB's zip archive "on demand".
 If the server does not support "accept-ranges: bytes", then the download fallback is used (for small EPUB files only).
+
+Loads of sample EPUBs located in this GitHub repository, in both exploded and zipped form:
+https://github.com/pmstss/epub-books
+
+For example, this large video/audio EPUB:
+https://github.com/pmstss/epub-books/blob/master/cc-shared-culture.epub
+...can be referenced directly via a rawgit.com URL:
+`https://rawgit.com/pmstss/epub-books/master/cc-shared-culture.epub`
+...and its contents displayed:
+https://readium2-jjctablmsq.now.sh/pub/aHR0cHM6Ly9yYXdnaXQuY29tL3Btc3Rzcy9lcHViLWJvb2tzL21hc3Rlci9jYy1zaGFyZWQtY3VsdHVyZS5lcHVi/manifest.json/show/all
+...checkout video streaming:
+https://readium2-jjctablmsq.now.sh/pub/aHR0cHM6Ly9yYXdnaXQuY29tL3Btc3Rzcy9lcHViLWJvb2tzL21hc3Rlci9jYy1zaGFyZWQtY3VsdHVyZS5lcHVi/EPUB/video/shared-culture.mp4
+(in the Google Chrome web browser, the video scrub bar indicates clearly the HTTP byte ranges that are prefetched for media playback of small portions only)
 
 # Raw JSON data
 
