@@ -34,7 +34,7 @@ If the server does not support "accept-ranges: bytes", then the download fallbac
 Loads of sample EPUBs located in this GitHub repository, in both exploded and zipped form:
 https://github.com/pmstss/epub-books
 
-For example, this large video/audio EPUB:
+For example, this large video/audio EPUB (30MB):
 https://github.com/pmstss/epub-books/blob/master/cc-shared-culture.epub
 ...can be referenced directly via a rawgit.com URL:
 `https://rawgit.com/pmstss/epub-books/master/cc-shared-culture.epub`
@@ -43,6 +43,12 @@ https://readium2-jjctablmsq.now.sh/pub/aHR0cHM6Ly9yYXdnaXQuY29tL3Btc3Rzcy9lcHViL
 ...checkout video streaming:
 https://readium2-jjctablmsq.now.sh/pub/aHR0cHM6Ly9yYXdnaXQuY29tL3Btc3Rzcy9lcHViLWJvb2tzL21hc3Rlci9jYy1zaGFyZWQtY3VsdHVyZS5lcHVi/EPUB/video/shared-culture.mp4
 (in the Google Chrome web browser, the video scrub bar indicates clearly the HTTP byte ranges that are prefetched for media playback of small portions only)
+
+Other large EPUBs (10-20MB):
+https://rawgit.com/pmstss/epub-books/master/moby-dick-mo.epub
+and
+https://rawgit.com/pmstss/epub-books/master/kusamakura-japanese-vertical-writing.epub
+
 
 # Raw JSON data
 
