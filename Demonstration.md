@@ -44,10 +44,10 @@ https://readium2-mlowondbfb.now.sh/pub/aHR0cHM6Ly9yYXdnaXQuY29tL3Btc3Rzcy9lcHViL
 https://readium2-mlowondbfb.now.sh/pub/aHR0cHM6Ly9yYXdnaXQuY29tL3Btc3Rzcy9lcHViLWJvb2tzL21hc3Rlci9jYy1zaGFyZWQtY3VsdHVyZS5lcHVi/EPUB/video/shared-culture.mp4
 (in the Google Chrome web browser, the video scrub bar indicates clearly the HTTP byte ranges that are prefetched for media playback of small portions only)
 
-Other large EPUBs (10-20MB):
-https://rawgit.com/pmstss/epub-books/master/moby-dick-mo.epub
+Other large EPUBs (10-20MB) to try in https://readium2-mlowondbfb.now.sh/url :
+`https://rawgit.com/pmstss/epub-books/master/moby-dick-mo.epub`
 and
-https://rawgit.com/pmstss/epub-books/master/kusamakura-japanese-vertical-writing.epub
+`https://rawgit.com/pmstss/epub-books/master/kusamakura-japanese-vertical-writing.epub`
 
 
 # Raw JSON data
