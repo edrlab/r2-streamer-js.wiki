@@ -29,6 +29,7 @@ Assuming some EPUB files are present inside a folder path (replace `PATH_TO_EPUB
 * Click on any blue link at the top of the page (each link corresponds to an EPUB file discovered inside the folder, but note that subfolders are not scanned by this simple server demo / test CLI)
 * Click on the `./manifest.json/show/all` link, this will display the Readium WebPub Manifest with clickable links to resources (images, CSS, HTML, etc.)
 * Note that the `http://127.0.0.1:3000/pub/_ID_/manifest.json` URL endpoint (without `/show/all`) serves the raw JSON resource, which is probably what a real world deployment would use. The `/show/all` URL is here to facilitate debugging / exploration of Readium WebPub Manifest JSON.
+* In the above URL, the `_ID_` token represents the "unique identifier" of the publication served by the streamer software component. This is not `dc:identifier` / ISBN / UUID, etc., this is in fact the base64 encoding of the publication's filepath.
 
 A production deployment of the `r2-streamer-js` would typically not use the built-in CLI as-is (i.e. https://github.com/readium/r2-streamer-js/blob/develop/src/http/server-cli.ts ), but instead a smarter CLI should be implemented to meet real-world needs. The core server runtime can be created with the following lines of code:
 ```js
