@@ -1,7 +1,7 @@
 ## Prerequisites:
 
-1) `node --version` => `v16.13.0` (or greater)
-2) `npm --version` => `8.1.4` (or greater)
+1) `node --version` => `18` (or greater)
+2) `npm --version` => `9` (or greater)
 
 https://nodejs.org
 
@@ -54,7 +54,9 @@ Finally, note that removing publication files causes an attempt to dispose files
 
 ## Try the "r2-shared-js" CLI
 
-Assuming some DAISY2.02 audio-only publications are present inside a folder path (replace `PATH_TO_DAISY_FOLDER` with your own filesystem location, which can be absolute or relative to the current `pwd` folder):
+Assuming some DAISY2.02 audio-only (see note below) publications are present inside a folder path (replace `PATH_TO_DAISY_FOLDER` with your own filesystem location, which can be absolute or relative to the current `pwd` folder):
+
+NOTE: since v1.0.69, full synchronized text/audio publications are supported too (see https://github.com/readium/r2-shared-js/blob/develop/CHANGELOG.md#1069 )
 
 * `DEBUG=r2:* node /usr/local/bin/r2-shared-js-cli PATH_TO_DAISY_FOLDER/book.zip PATH_TO_DAISY_FOLDER generate-daisy-audio-manifest-only` (note that `DEBUG=r2:*` is optional, but useful to display runtime information in the console ... for even more verbosity, use `DEBUG=*`)
 
@@ -62,11 +64,11 @@ In the above example, `PATH_TO_DAISY_FOLDER/book.zip` refers to a zipped DAISY f
 
 * `DEBUG=r2:* node /usr/local/bin/r2-shared-js-cli PATH_TO_DAISY_FOLDER/book/ PATH_TO_DAISY_FOLDER generate-daisy-audio-manifest-only`
 
-When the `DEBUG` flag is used, the console displays the following in case of success: `DAISY audio only book => manifest-audio.json` and `DAISY-EPUB-RWPM done.`
+When the `DEBUG` flag is used, the console displays the following in case of success: `DAISY audio only book => manifest-audio.json (generateDaisyAudioManifestOnly ***_manifest.json)` and `generateDaisyAudioManifestOnly OK: PATH/TO/*_manifest.json` and `DAISY-EPUB-RWPM done.`
 
 The Readium WebPub Manifest JSON files are created based on the original DAISY filename, for example: `book.zip_manifest.json` or `book_manifest.json` with the unzipped folder. This file naming convention is critical, the DAISY and JSON file names must be kept in sync.
 
-Note that the `generate-daisy-audio-manifest-only` command line parameter can only be used with audio-only DAISY books, not with full-text full-audio publications. When this CLI parameter is omitted, a full `.webpub` zipped publication is generated in the destination folder instead of just the JSON manifest. The full conversion process involves renaming files from the original DAISY fileset (notably, XML vs. HTML vs. XHTML file extensions), and other files are created too (notably, DAISY3 DTBOOK to XHTML, or SMIL to XHTML). With audio-only books, the generated `.webpub` archive can be unzipped to reveal both `manifest.json` (i.e. the default one which relies on EPUB3 Media Overlays SMIL in order to preserve the phrase-level DAISY navigation) and `manifest-audio.json` (i.e. the simplified audiobook with reading order, TOC, pagelist, but no phrase-level navigation). A `.webpub` file can directly be ingested by the streamer via `server.addPublications()`.
+Note that the `generate-daisy-audio-manifest-only` command line parameter cannot be used with text-only publications, for obvious reasons. When this CLI parameter is omitted, a full `.webpub` zipped publication is generated in the destination folder instead of just the JSON manifest. The full conversion process involves renaming files from the original DAISY fileset (notably, XML vs. HTML vs. XHTML file extensions), and other files are created too (notably, DAISY3 DTBOOK to XHTML, or SMIL to XHTML). With audio-only books, the generated `.webpub` archive can be unzipped to reveal both `manifest.json` (i.e. the default one which relies on EPUB3 Media Overlays SMIL in order to preserve the phrase-level DAISY navigation) and `manifest-audio.json` (i.e. the simplified audiobook with reading order, TOC, pagelist, but no phrase-level navigation). A `.webpub` file can directly be ingested by the streamer via `server.addPublications()`.
 
 ## Wrapping up
 
